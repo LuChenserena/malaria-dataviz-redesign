@@ -1,4 +1,4 @@
-# Data Visualization Critique & Dashboard Architecture: Global Malaria Elimination 🌍📊
+# Data Visualization Critique & Dashboard Architecture: Global Malaria Elimination [hand drawing] 🌍📊
 
 This repository contains an academic critique of a published World Health Organization (WHO) infographic and a comprehensive UX/UI redesign proposal for a mobile-optimized interactive dashboard. 
 
