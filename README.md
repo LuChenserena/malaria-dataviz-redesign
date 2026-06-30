@@ -32,5 +32,4 @@ To resolve these issues and support fair cross-country comparisons, a mobile-opt
 ## 📂 Repository Structure
 ```text
 ├── README.md
-├── visual_encoding_critique.pdf      # Detailed analysis of the original infographic's flaws
-└── dashboard_redesign_prototype.pdf  # The proposed interactive mobile dashboard architecture
+└── malaria-dataviz-redesign.pdf      # Comprehensive report including the visual encoding critique and the interactive dashboard redesign architecture
